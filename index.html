@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nexal Bootcamp | 7-Week Live AI-Powered Data Analytics Bootcamp</title>
-<meta name="description" content="In 7 beginner-friendly weeks, build an end-to-end AI-powered inventory intelligence system with SQL, Python, Power BI, AI, and n8n. Live instructor-led cohort for KES 4,999.">
+<title>Nexal Bootcamp | Learn AI & Data Analytics by Building End-to-End Projects</title>
+<meta name="description" content="Learn AI and Data Analytics by building an end-to-end project that solves a real business problem, not mastering tool features. 7-week live cohort for KES 4,999.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Nexal Bootcamp · 7-Week Live Cohort | AI-Powered Data Analytics">
-<meta property="og:description" content="Become an AI-powered data analyst who solves business problems, not just masters tool features. Build a real inventory intelligence system in 7 beginner-friendly weeks.">
+<meta property="og:title" content="Nexal Bootcamp | Learn AI & Data Analytics by Building End-to-End Projects">
+<meta property="og:description" content="Stop memorizing tool features. Build an end-to-end AI-powered inventory intelligence system in 7 beginner-friendly weeks.">
 <meta property="og:url" content="https://mwangomeeric39-debug.github.io/nexal/">
 <meta property="og:image" content="https://mwangomeeric39-debug.github.io/nexal/nexal-thumbnail-clean.png">
 <meta property="og:image:width" content="1200">
@@ -21,10 +21,10 @@ body{margin:0;background:var(--navy);color:var(--text);font-family:system-ui,-ap
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 section{padding:70px 0}.alt{background:var(--navy2)}
 .eyebrow{color:var(--teal);font-weight:700;letter-spacing:.14em;font-size:.8rem;text-transform:uppercase}
-h1{font-size:clamp(2rem,5.2vw,3.35rem);line-height:1.12;margin:12px 0 18px;font-weight:800}
+h1{font-size:clamp(2.1rem,5.4vw,3.55rem);line-height:1.08;margin:12px 0 18px;font-weight:800;letter-spacing:-.02em}
 h1 em{font-style:normal;color:var(--yellow)}
 h2{font-size:clamp(1.6rem,3.5vw,2.3rem);line-height:1.2;margin:8px 0 14px}
-.lead{color:var(--muted);font-size:1.08rem;max-width:720px}
+.lead{color:var(--muted);font-size:1.08rem;max-width:740px}
 nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
 .logo{font-weight:800;letter-spacing:.18em;font-size:1.2rem}.logo span{color:var(--teal)}
 .btn{display:inline-block;background:var(--yellow);color:#0A1628;font-weight:800;text-decoration:none;padding:16px 28px;border-radius:10px;font-size:1.05rem;transition:transform .15s,box-shadow .15s}
@@ -32,9 +32,19 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0
 .btn.sm{padding:10px 18px;font-size:.9rem}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 12px}
 .chip{border:1px solid rgba(20,184,166,.5);color:var(--teal);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600}
-.reassure{color:var(--text);font-size:.96rem;margin:0 0 22px;max-width:720px}
+.reassure{color:var(--text);font-size:.96rem;margin:0 0 22px;max-width:740px}
 .meta{color:var(--muted);margin-top:16px;font-size:.95rem}.meta b{color:var(--text)}
 .hero{padding:30px 0 76px;background:radial-gradient(900px 400px at 85% 0,rgba(20,184,166,.18),transparent 60%)}
+.compare{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:24px}
+.cmp-card{border-radius:16px;padding:24px}
+.cmp-bad{background:rgba(255,255,255,.03);border:1px dashed rgba(255,255,255,.2)}
+.cmp-good{background:rgba(20,184,166,.1);border:1.5px solid var(--teal)}
+.cmp-label{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.cmp-bad .cmp-label{color:var(--muted)}
+.cmp-good .cmp-label{color:var(--yellow)}
+.cmp-card ul{margin:0;padding-left:18px}
+.cmp-card li{margin:8px 0;font-size:.95rem}
+.cmp-bad li{color:var(--muted)}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:28px}
 .card{background:var(--card);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:22px}
 .card h3{margin:6px 0 8px;font-size:1.08rem}
@@ -42,7 +52,6 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0
 .card .out{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);color:var(--text);font-size:.88rem}
 .card .out b{color:var(--teal)}
 .num{color:var(--yellow);font-weight:800;font-size:.8rem;letter-spacing:.1em}
-.pain{padding-left:20px;max-width:720px}.pain li{margin:10px 0;color:var(--muted)}.pain li b{color:var(--text)}
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:26px}
 .flow span{background:var(--card);border:1px solid rgba(20,184,166,.4);border-radius:8px;padding:8px 14px;font-weight:600;font-size:.9rem}
 .flow i{color:var(--yellow);font-style:normal;font-weight:800}
@@ -81,36 +90,50 @@ footer{padding:34px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
 <header class="hero"><div class="wrap">
 <nav><div class="logo">NEX<span>AL</span></div><a class="btn sm" href="#" data-pay>Join the 7-Week Bootcamp</a></nav>
 <div class="eyebrow" style="margin-top:46px">Nexal Bootcamp · 7-Week Live Cohort</div>
-<h1>Become an <em>AI-Powered Data Analyst</em> who solves business problems, not just masters tool features.</h1>
-<p class="lead">Most courses teach you how to make pretty charts. Companies don't need more dashboards. They need analysts who can prevent stockouts, cut waste, and drive decisions. In 7 beginner-friendly weeks, you will build an end-to-end AI-Powered Inventory Intelligence System from scratch, using SQL, Python, Power BI, AI, and n8n to solve a real operational problem step by step.</p>
+<h1>Learn <em>AI and Data Analytics</em> by building end-to-end projects that solve real business problems, not mastering tool features.</h1>
+<p class="lead">Tool menus fade. Business problems pay. Instead of watching endless button-click tutorials, spend 7 live weeks wiring SQL, Python, Power BI, AI, and n8n into one working inventory intelligence system that stops stockouts and frees cash.</p>
 <div class="chips"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Power BI</span><span class="chip">AI</span><span class="chip">n8n</span></div>
-<p class="reassure">Zero coding experience required. We start from scratch and use AI as your guided co-pilot so you never get stuck on syntax.</p>
+<p class="reassure">Zero coding experience required. We start from the business problem and use AI as your guided co-pilot so you learn how to ship and verify, not memorize syntax.</p>
 <a class="btn" href="#" data-pay>Join the 7-Week Bootcamp – KES 4,999</a>
 <p class="meta"><b>7 Weeks</b> · Live Online Sessions (e.g., Every Saturday, 2 Hours) + Session Recordings, Step-by-Step Templates &amp; Community Support · Starts 7 January</p>
 </div></header>
 
 <section class="alt"><div class="wrap">
-<div class="eyebrow">The gap</div>
-<h2>The tools are not what is holding you back</h2>
-<ul class="pain">
-<li><b>Tutorial projects.</b> Generic datasets that look the same as everyone else's portfolio.</li>
-<li><b>Dashboards without a decision.</b> Charts that look good but change nothing for the business.</li>
-<li><b>No end-to-end experience.</b> You can use each tool, but have never connected them into one working system.</li>
-<li><b>No measurable impact.</b> In interviews and appraisals, "I built a dashboard" is not enough.</li>
+<div class="eyebrow">System vs. Tool Features</div>
+<h2>Why mastering tool features still leaves people unhireable</h2>
+<p class="lead">Hiring managers and founders do not pay for ribbon knowledge. They pay for someone who can take messy operational data, diagnose a costly bottleneck, and ship an automated fix.</p>
+<div class="compare">
+<div class="cmp-card cmp-bad">
+<div class="cmp-label">What Most Courses Teach</div>
+<ul>
+<li>Isolated feature tours and disconnected button clicks</li>
+<li>Generic datasets that every applicant already has</li>
+<li>Static charts with zero operational ownership</li>
+<li>"I know DAX, SQL, and Python" with nothing shipped</li>
 </ul>
-<p class="lead" style="margin-top:18px">Technical skills help you work with data, business understanding tells you what to investigate, and problem-solving turns findings into action, with AI acting as an accelerator rather than a crutch.</p>
+</div>
+<div class="cmp-card cmp-good">
+<div class="cmp-label">What Nexal Drills Into You</div>
+<ul>
+<li>One connected end-to-end AI + data system from raw input to alert</li>
+<li>Real stockout, overstock, and working-capital trade-offs</li>
+<li>Forecasts, reorder math, executive views, and n8n triggers</li>
+<li>A live case study you can defend in any interview</li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section><div class="wrap">
-<div class="eyebrow">The project</div>
-<h2>Build one real AI-powered inventory intelligence system</h2>
-<p class="lead">Investigate why a business keeps running out of stock and tying up cash. Stockouts and overstock cost businesses sales and working capital, so the impact of what you build is easy to measure and explain.</p>
+<div class="eyebrow">The End-to-End Project</div>
+<h2>One connected system, from messy rows to automated action</h2>
+<p class="lead">Every tool earns its seat inside one supply chain problem: why businesses run out of bestsellers while locking cash in slow stock.</p>
 <div class="flow"><span>Data</span><i>→</i><span>Clean</span><i>→</i><span>SQL</span><i>→</i><span>Forecast</span><i>→</i><span>Reorder logic</span><i>→</i><span>Dashboard</span><i>→</i><span>AI insight</span><i>→</i><span>Alerts</span></div>
 </div></section>
 
 <section class="alt"><div class="wrap">
-<div class="eyebrow">What you will build</div>
-<h2>Eight steps, each with a result you can show</h2>
+<div class="eyebrow">What You Will Build</div>
+<h2>Eight steps, each shipping a real artifact</h2>
 <div class="grid">
 <div class="card"><div class="num">STEP 01</div><h3>Import historical data</h3><p>Bring sales and inventory data together in one place.</p><div class="out"><b>You produce:</b> A structured dataset of sales and stock.</div></div>
 <div class="card"><div class="num">STEP 02</div><h3>Clean and transform</h3><p>Fix duplicates and gaps so the data can be trusted.</p><div class="out"><b>You produce:</b> Analysis-ready tables.</div></div>
@@ -138,18 +161,18 @@ footer{padding:34px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
 </div></section>
 
 <section class="alt"><div class="wrap center who">
-<div class="eyebrow">Who it is for</div>
-<h2>Wherever you are on your data journey</h2>
+<div class="eyebrow">Who It Is For</div>
+<h2>Wherever you are, ship systems people actually use</h2>
 <div class="grid">
-<div class="card"><h3>Starting out</h3><p>Learn data analytics through a real business problem instead of isolated tool tutorials.</p></div>
-<div class="card"><h3>Switching careers</h3><p>Build a project that shows employers you can think like an analyst, not just use software.</p></div>
-<div class="card"><h3>Already working with data</h3><p>Move beyond dashboards to investigation, insight, automation, and recommendations.</p></div>
+<div class="card"><h3>Starting out</h3><p>Learn AI and analytics inside a real operational build instead of isolated feature checklists.</p></div>
+<div class="card"><h3>Switching careers</h3><p>Walk into interviews with a working end-to-end system, not another cloned dashboard.</p></div>
+<div class="card"><h3>Already working with data</h3><p>Go beyond reporting to forecasting, AI synthesis, and automated alerts.</p></div>
 </div>
 <div class="stack"><span>SQL</span><span>Python</span><span>Power BI</span><span>AI</span><span>n8n</span></div>
 </div></section>
 
 <section><div class="wrap center">
-<div class="eyebrow">Your instructor</div>
+<div class="eyebrow">Your Instructor</div>
 <h2>Practical execution over theory</h2>
 <div class="instructor">
 <img class="avatar" src="erick-avatar.jpg" alt="Erick Mwangome, Nexal Bootcamp instructor">
@@ -207,7 +230,7 @@ footer{padding:34px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
 </ol>
 </div></section>
 
-<footer><div class="wrap">NEXAL · 7-Week Live AI-Powered Data Analytics Bootcamp · Practical execution over theory</div></footer>
+<footer><div class="wrap">NEXAL · Learn AI &amp; Data Analytics by Building End-to-End Projects · Starts 7 January</div></footer>
 
 <script>
 var PAYSTACK_URL = "https://paystack.shop/pay/power-bi-bootcamp";
