@@ -57,9 +57,11 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0
 .instructor-sub{color:var(--muted);font-size:.94rem;margin:0}
 .faq{max-width:760px;margin:24px auto 0;display:grid;gap:12px;text-align:left}
 .faq details{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:16px 20px}
-.faq summary{cursor:pointer;font-weight:700;color:var(--text);list-style:none}
+.faq summary{cursor:pointer;font-weight:700;color:var(--text);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
-.faq p{margin:10px 0 0;color:var(--muted);font-size:.94rem}
+.faq .plus{flex:0 0 28px;width:28px;height:28px;border-radius:999px;border:1px solid rgba(20,184,166,.55);color:var(--teal);font-weight:800;font-size:1.15rem;line-height:1;display:grid;place-items:center;transition:transform .2s,background-color .2s,color .2s}
+.faq details[open] .plus{transform:rotate(45deg);background:var(--teal);color:var(--navy);border-color:var(--teal)}
+.faq p{margin:12px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.07);color:var(--muted);font-size:.94rem}
 .price-box{background:linear-gradient(160deg,var(--card),#0E1F3A);border:2px solid var(--yellow);border-radius:18px;padding:34px;max-width:580px;margin:28px auto 0;text-align:center}
 .price{font-size:3.1rem;font-weight:800;color:var(--yellow);line-height:1}.price small{font-size:1rem;color:var(--muted);font-weight:600}
 .price-box ul{list-style:none;padding:0;margin:22px 0;text-align:left}
@@ -162,20 +164,20 @@ footer{padding:34px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
 <div class="eyebrow">FAQ</div>
 <h2>Quick answers before you enroll</h2>
 <div class="faq">
-<details open>
-<summary>Do I need prior coding or data experience?</summary>
+<details>
+<summary><span>Do I need prior coding or data experience?</span><span class="plus" aria-hidden="true">+</span></summary>
 <p>No, the cohort is beginner-friendly from Day 1. We start from the business problem and use AI as a guided co-pilot while teaching you how to verify outputs.</p>
 </details>
 <details>
-<summary>What laptop specs or software do I need?</summary>
+<summary><span>What laptop specs or software do I need?</span><span class="plus" aria-hidden="true">+</span></summary>
 <p>A standard Windows or Mac laptop is enough. All tools used in the workflow are free, browser-based, or free desktop versions with setup guides provided.</p>
 </details>
 <details>
-<summary>What if I miss a live class?</summary>
+<summary><span>What if I miss a live class?</span><span class="plus" aria-hidden="true">+</span></summary>
 <p>All live sessions are recorded and paired with step-by-step templates and community support so you can catch up without falling behind.</p>
 </details>
 <details>
-<summary>Will I get a certificate and portfolio project?</summary>
+<summary><span>Will I get a certificate and portfolio project?</span><span class="plus" aria-hidden="true">+</span></summary>
 <p>Yes, you graduate with an end-to-end inventory intelligence portfolio project you can demonstrate in interviews, plus a completion certificate.</p>
 </details>
 </div>
